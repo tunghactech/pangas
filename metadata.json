@@ -1,0 +1,8 @@
+{
+  "name": "Hướng Dẫn Đo Kiểm & Chẩn Đoán Pan Bệnh Điều Hòa",
+  "description": "Ứng dụng hỗ trợ sinh viên học tập, thực hành đo kiểm và chẩn đoán các Pan bệnh hệ thống điều hòa không khí dựa trên các chỉ số cảm biến nhiệt độ và áp suất.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
