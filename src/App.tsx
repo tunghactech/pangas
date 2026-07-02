@@ -764,7 +764,7 @@ export default function App() {
                     </p>
                   </div>
                   <span className="px-2 py-1 bg-slate-950 text-[10px] font-bold tracking-wider text-slate-400 border border-slate-850 rounded uppercase">
-                    R22 / R410A Cycle
+                    R32 Cycle
                   </span>
                 </div>
 
@@ -1728,7 +1728,7 @@ export default function App() {
               {/* Formula Quick reference card */}
               <div className="bg-slate-900 border border-slate-800 rounded-2xl p-4 shadow-xl text-xs space-y-3">
                 <span className="font-bold text-slate-200 block border-b border-slate-800 pb-2">
-                  Bảng tra nhanh công thức (R22/R410A)
+                  Bảng tra nhanh công thức (R32)
                 </span>
                 <div className="space-y-2 font-mono text-slate-300">
                   <div className="flex justify-between">
@@ -2624,7 +2624,7 @@ export default function App() {
           <div className="flex gap-4">
             <span className="hover:text-slate-400 transition-colors cursor-help flex items-center gap-1">
               <HelpCircle className="w-3.5 h-3.5" />
-              Sổ tay tra cứu R22/R410A
+              Sổ tay tra cứu R32
             </span>
           </div>
         </div>

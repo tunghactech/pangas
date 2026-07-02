@@ -43,13 +43,13 @@ export interface PanCase {
   };
 }
 
-// 1. Công thức ước lượng T11 từ HP (R22/R410A)
-// Đối với R22, áp suất ngưng tụ HP (psi) tương ứng với nhiệt độ bão hòa T11 (°C)
+// 1. Công thức ước lượng T11 từ HP (R32)
+// Đối với R32, áp suất ngưng tụ HP (psi) tương ứng với nhiệt độ bão hòa T11 (°C)
 // Ví dụ: HP = 400 psi -> T11 khoảng 67°C. HP = 450 psi -> T11 khoảng 73°C.
 // Ta dùng công thức xấp xỉ: T11 = (HP - 400) * 0.12 + 67
 export function calculateT11(HP: number): number {
   if (HP <= 0) return 0;
-  // Xấp xỉ thực tế cho môi chất lạnh áp suất cao (ví dụ R410A thông dụng hiện nay)
+  // Xấp xỉ thực tế cho môi chất lạnh áp suất cao (ví dụ R32 thông dụng hiện nay)
   // 400 psi tương ứng ~67-68°C. 450 psi ~73-74°C.
   const temp = (HP - 400) * 0.12 + 67;
   return Math.round(temp * 10) / 10;
